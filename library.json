@@ -1,7 +1,7 @@
 {
   "name": "TPanelS3ArduinoSupport",
   "version": "0.0.5",
-  "description": "Arduino support library for TPanelS3 with LVGL 9.5.0",
+  "description": "Arduino support library for TPanelS3 with LVGL 9.6.0",
   "keywords": "tpanels3, esp32, display, lvgl",
   "authors": [
     {
@@ -20,7 +20,7 @@
     {
       "owner": "lvgl",
       "name": "lvgl",
-      "version": "9.5.0"
+      "version": "9.6.0"
     },
     {
       "name": "TouchLib",
